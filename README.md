@@ -2,9 +2,9 @@
 
 One or two sentences: what this project does and who it is for.
 
-**Intern:** Your name
-**Course:** AI & Machine Learning / Full-Stack Web & Cloud / Mobile App
-**Demo:** Link, or a screenshot below
+- **Intern:** Your name
+- **Course:** AI & Machine Learning / Full-Stack Web & Cloud / Mobile App
+- **Demo:** Link, or a screenshot below
 
 ## Features
 
